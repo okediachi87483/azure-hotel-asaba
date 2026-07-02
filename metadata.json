@@ -1,0 +1,6 @@
+{
+  "name": "Azure Grand Hotel",
+  "description": "World-class luxury hotel website for Azure Grand Hotel, featuring immersive design, booking systems, dining, spa, and an AI-powered concierge chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

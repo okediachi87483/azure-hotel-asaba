@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-gold-50: #FCF9F2;
+  --color-gold-100: #F6EEDB;
+  --color-gold-200: #EADCB6;
+  --color-gold-300: #DCBF86;
+  --color-gold-400: #CB9F55;
+  --color-gold-500: #B38234;
+  --color-gold-600: #9E6D28;
+  --color-gold-700: #845720;
+  --color-gold-800: #6B431B;
+  --color-gold-900: #553316;
+  
+  --color-navy-50: #F4F6F9;
+  --color-navy-100: #E4E9F2;
+  --color-navy-200: #C4D1E5;
+  --color-navy-300: #94ACD2;
+  --color-navy-400: #5D80B8;
+  --color-navy-500: #3C5C96;
+  --color-navy-600: #2C4576;
+  --color-navy-700: #1F3054;
+  --color-navy-800: #14203B;
+  --color-navy-900: #0B1F3A; /* Luxury Deep Navy */
+}
+
+/* Base custom styles */
+body {
+  @apply bg-[#F8F6F0] text-[#222222] font-sans antialiased selection:bg-gold-200 selection:text-gold-900;
+  scroll-behavior: smooth;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(11, 31, 58, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-panel-light {
+  background: rgba(248, 246, 240, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(11, 31, 58, 0.08);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8F6F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CB9F55;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B38234;
+}
+
+/* Luxury gold text reflections */
+.text-gold-shimmer {
+  background: linear-gradient(to right, #B38234 0%, #F6EEDB 50%, #B38234 100%);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shimmer-gold 6s linear infinite;
+}
+
+@keyframes shimmer-gold {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+/* Card custom hover states */
+.luxury-hover-card {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-hover-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(11, 31, 58, 0.08);
+  border-color: rgba(212, 175, 55, 0.4);
+}
